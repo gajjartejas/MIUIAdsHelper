@@ -2,7 +2,7 @@
 
 Public webpage: https://gajjartejas.github.io/miui-ads-helper-website/terms/
 
-These terms apply to MIUI Ads Helper (listed on Google Play as “MIUI - Ads helper”, package **com.tejasgajjar.miuiadshelper**) and its public information website. Please read them before using the app or buying an optional digital feature.
+These terms apply to Ad Settings Guide (Android package **com.tejasgajjar.miuiadshelper**) and its public information website. Please read them before using the app or buying an optional digital feature.
 
 Effective date and last updated: 9 November 2026
 
@@ -18,13 +18,13 @@ These are the developer contact details published in the [Google Play listing’
 
 ## 2. What the service does
 
-MIUI Ads Helper provides instructions and shortcuts to ad and recommendation settings on supported Xiaomi devices and apps. It does not guarantee the removal of all advertising, automatically change all device settings, or guarantee access to restricted system screens. It is an independent project, not affiliated with or endorsed by Xiaomi.
+Ad Settings Guide provides instructions and shortcuts to ad and recommendation settings in selected apps on supported phones. It does not guarantee the removal of all advertising, automatically change all device settings, or guarantee access to restricted system screens. It is developed independently of device manufacturers.
 
 You choose which settings to change. Review each guide and the effect of a change before proceeding. Device region, system version, manufacturer restrictions, and app updates can affect compatibility. Keep access to your device and Google Play account secure.
 
 ## 3. Free guides and optional in-app purchases
 
-The core settings guides are available without a purchase. The current Android app offers **one-time, non-consumable in-app purchases through Google Play Billing**. These support development and unlock the app’s paid appearance controls, such as theme and accent-color customization, in versions that offer those controls. They do not purchase ad removal from Xiaomi or any other third-party app.
+The core settings guides are available without a purchase. The current Android app offers **one-time, non-consumable in-app purchases through Google Play Billing**. These support development and unlock the app’s paid appearance controls, such as theme and accent-color customization, in versions that offer those controls. They do not purchase ad removal from any third-party app.
 
 Options described as “Cup of Tea”, “Pizza”, “Lunch”, or similar support amounts are digital in-app purchases. No food, drink, or other physical product is supplied, and these payments are not represented as tax-deductible charitable donations. The current options activate the same purchase entitlement; a higher support amount does not promise additional features unless the purchase description expressly says so.
 
@@ -38,7 +38,7 @@ Digital access is normally activated after Google Play confirms a successful pur
 
 ## 5. Restoring purchases
 
-Non-consumable purchases are associated with the Google Play account used to buy them. On a compatible Android device, sign into that same Google Play account and reopen MIUI Ads Helper or its purchase screen. The app checks available purchases and attempts to restore its paid entitlement. Restoration depends on Google Play returning a valid purchase for this app.
+Non-consumable purchases are associated with the Google Play account used to buy them. On a compatible Android device, sign into that same Google Play account and reopen Ad Settings Guide or its purchase screen. The app checks available purchases and attempts to restore its paid entitlement. Restoration depends on Google Play returning a valid purchase for this app.
 
 Purchases are not automatically transferable between different Google accounts, other apps, or other app stores. Uninstalling the app is not a refund request. A refunded, canceled, or revoked purchase may no longer qualify for paid access, subject to applicable consumer rights. If restoration fails, contact the developer with the item name and Google Play order number; do not send payment-card details, passwords, or verification codes.
 

@@ -16,7 +16,7 @@ end
 
 $RNFirebaseDisableSPM = true
 
-target 'MIUIAdsHelper' do
+target 'AdSettingsGuide' do
   config = use_native_modules!
 
   use_frameworks! :linkage => :static

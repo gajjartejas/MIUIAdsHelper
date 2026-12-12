@@ -54,6 +54,6 @@ extensions.configure(com.facebook.react.ReactSettingsExtension) { ex ->
         ex.autolinkLibrariesFromCommand()
     }
 }
-rootProject.name = 'MIUIAdsHelper'
+rootProject.name = 'AdSettingsGuide'
 include ':app'
 includeBuild('../node_modules/@react-native/gradle-plugin')

@@ -108,7 +108,7 @@ android {
     buildToolsVersion rootProject.ext.buildToolsVersion
     compileSdk rootProject.ext.compileSdkVersion
 
-    namespace "com.miuiadshelper"
+    namespace "com.adsettingsguide"
     packaging {
         jniLibs {
             // Extract native libraries at installation instead of loading them directly
@@ -179,9 +179,14 @@ def verifyNativeRuntime = { File artifact, String prefix ->
 tasks.matching { it.name in ["assembleRelease", "bundleRelease"] }.configureEach {
     doLast {
         def bundle = name == "bundleRelease"
-        def artifacts = fileTree(layout.buildDirectory.dir(bundle ? "outputs/bundle/release" : "outputs/apk/release")) {
-            include(bundle ? "*.aab" : "*.apk")
-        }.files
+        def ext = bundle ? "*.aab" : "*.apk"
+        def searchDirs = [
+            layout.buildDirectory.dir(bundle ? "outputs/bundle/release" : "outputs/apk/release"),
+            layout.projectDirectory.dir("release")
+        ]
+        def artifacts = searchDirs.collectMany { dir ->
+            fileTree(dir) { include(ext) }.files as List
+        }
         if (artifacts.empty) throw new GradleException("No release artifact found for native runtime verification")
         artifacts.each { verifyNativeRuntime(it, bundle ? "base/" : "") }
     }

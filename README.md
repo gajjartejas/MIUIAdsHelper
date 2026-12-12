@@ -1,9 +1,9 @@
 [<img align="right" src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/instagram.svg" width="50" height="50" />](http://www.instagram.com/gajjartejas)
 [<img align="right" src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/twitter.svg" width="50" height="50" />](http://www.twitter.com/gajjartejas)
 
-# Introduction
+# Ad Settings Guide
 
-This application allows you to enable/disable ads or recommendations for various apps in Xiaomi (MIUI) devices with its simple and awesome card UI. There is a wide set of apps where you can able to enable or disable ads/recommendations. It's free and available to every Xiaomi's MIUI device.
+Ad Settings Guide is an independent app for finding ad and recommendation settings in supported system apps. It provides instructions and shortcuts where available and is developed independently of device manufacturers.
 
 ## Installation
 
@@ -13,22 +13,17 @@ This application allows you to enable/disable ads or recommendations for various
 
 ### Screenshots
 
-|                                                 |                                                     |                                              |                                              |                                         |
-| :---------------------------------------------: | :-------------------------------------------------: | :------------------------------------------: | :------------------------------------------: | :-------------------------------------: |
-| ![Accounts List](docs/images/v2.1.0/home-1.png) | ![Transactions List](docs/images/v2.1.0/home-2.png) | ![Reports](docs/images/v2.1.0/details-1.png) | ![Reports](docs/images/v2.1.0/details-2.png) | ![Reports](docs/images/v2.1.0/more.png) |
-
-|                                                   |                                                         |                                               |                                              |                                          |
-| :-----------------------------------------------: |:-------------------------------------------------------:| :-------------------------------------------: | :------------------------------------------: | :--------------------------------------: |
-| ![Accounts List](docs/images/v2.1.0/settings.png) | ![Transactions List](docs/images/v2.1.0/change-language.png) | ![Reports](docs/images/v2.1.0/appereance.png) | ![Reports](docs/images/v2.1.0/more-apps.png) | ![Reports](docs/images/v2.1.0/about.png) |
+| Choose a language | App preferences | Appearance |
+| :---: | :---: | :---: |
+| ![Choose a language](android/fastlane/metadata/android/en-US/images/phoneScreenshots/1_en-US.png) | ![App preferences](android/fastlane/metadata/android/en-US/images/phoneScreenshots/2_en-US.png) | ![Appearance](android/fastlane/metadata/android/en-US/images/phoneScreenshots/3_en-US.png) |
 
 The application supports Android 6.0 (API 23) and above.
 
 ## Features include:
 
-- Wide sets of MIUI apps supported. (MIUI 14, MIUI 13, MIUI 12 and MIUI 11 Supported.)
+- Guides for selected built-in apps and system settings on supported phones.
 - Simple card UI and simple navigation.
 - Supports easily navigating to ads or recommendations settings for some apps.
-- Ads setting is easily reversible.
 - Multi-language supported.
 - Dark theme support.
 
@@ -39,14 +34,14 @@ The application supports Android 6.0 (API 23) and above.
 
 If you want to build from source, just do
 
-    git clone https://github.com/gajjartejas/MIUIAdsHelper.git
-    cd MIUIAdsHelper
+    git clone https://github.com/gajjartejas/MIUIAdsHelper.git ad-settings-guide-source
+    cd ad-settings-guide-source
     npm install or yarn
     ./gradlew build
 
 ### With Android Studio
 
-1. Clone repo `git clone https://github.com/gajjartejas/MIUIAdsHelper.git`
+1. Clone the source repository: `git clone https://github.com/gajjartejas/MIUIAdsHelper.git`
 2. In Android Studio select "Open an existing Android Studio Project"
 3. Wait for Gradel to sync and then run or build.
 
@@ -62,4 +57,4 @@ There are many ways you can contribute to the development.
 
 ## License
 
-MIUIAdsHelper is licensed under the [GNU GENERAL PUBLIC LICENSE](https://github.com/gajjartejas/MIUIAdsHelper/blob/main/LICENSE).
+Ad Settings Guide is licensed under the [GNU GENERAL PUBLIC LICENSE](https://github.com/gajjartejas/MIUIAdsHelper/blob/main/LICENSE).

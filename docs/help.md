@@ -9,7 +9,7 @@ Open the app and browse **All guides**. Search for an app such as Music, Browser
 
 ## 2. Read before opening
 
-Choose a card to see its description, instructions, and special notes. Screen names and available toggles can differ by device region, MIUI or HyperOS version, and app version.
+Choose a card to see its description, instructions, and special notes. Screen names and available toggles can differ by phone, region, system version, and app version.
 
 ## 3. Open the settings
 
@@ -17,7 +17,7 @@ Tap the Open button if the guide has one. The app tries its known settings desti
 
 ## 4. Make the change yourself
 
-Find the recommendation or advertising option described in the guide and change it. MIUI Ads Helper does not automatically change your device settings. Repeat the steps to reverse a choice later.
+Find the recommendation or advertising option described in the guide and change it. Ad Settings Guide does not automatically change your device settings. Repeat the steps to reverse a choice later.
 
 ## When a shortcut does not work
 
