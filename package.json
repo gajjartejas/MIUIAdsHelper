@@ -1,6 +1,6 @@
 {
   "name": "ad-settings-guide",
-  "version": "3.0.2",
+  "version": "3.0.1",
   "private": true,
   "scripts": {
     "android": "react-native run-android",
