@@ -2,7 +2,7 @@
 
 Public webpage: https://gajjartejas.github.io/miui-ads-helper-website/privacy/
 
-MIUI Ads Helper is an independent app provided by Tejas Gajjar. This policy explains data use in the current app and on this public information website.
+Ad Settings Guide is an independent app provided by Tejas Gajjar. This policy explains data use in the current app and on this public information website.
 
 Effective date: 9 November 2026
 

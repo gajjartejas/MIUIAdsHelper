@@ -4,7 +4,7 @@ Public webpage: https://gajjartejas.github.io/miui-ads-helper-website/faq/
 
 ## Which phones are supported?
 
-The guides focus on Xiaomi’s MIUI apps and system settings. Availability varies by region, MIUI or HyperOS release, and app version. Not every setting is available on every device.
+The guides focus on selected built-in apps and system settings. Availability varies by phone, region, system version, and app version. Not every setting is available on every device.
 
 ## Which Android version do I need?
 
@@ -12,7 +12,7 @@ The current app source targets Android 7.0 (API 24) and later. Check the Google 
 
 ## Does it block all ads?
 
-No. MIUI Ads Helper is a guide to built-in ad and recommendation settings, not a network-wide ad blocker. It does not remove ads from every app or website.
+No. Ad Settings Guide is a guide to built-in ad and recommendation settings, not a network-wide ad blocker. It does not remove ads from every app or website.
 
 ## Do I need root?
 

@@ -1,5 +1,5 @@
 
-package com.miuiadshelper.opensettings;
+package com.adsettingsguide.opensettings;
 
 import com.facebook.react.ReactPackage;
 import com.facebook.react.bridge.NativeModule;

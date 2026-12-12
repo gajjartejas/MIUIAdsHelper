@@ -5,7 +5,7 @@ const Images = {
     app_icon: require('app/assets/images/app_icon.png'),
 
     ic_more_app_ohmc: require('app/assets/images/ic_more_app_ohmc.png'),
-    ic_more_app_miuiadshelper: require('app/assets/images/app_icon.png'),
+    ic_more_app_ad_settings_guide: require('app/assets/images/app_icon.png'),
     ic_more_app_kano: require('app/assets/images/ic_more_app_kano.png'),
     ic_more_app_pigo: require('app/assets/images/ic_more_app_pigo.png'),
 

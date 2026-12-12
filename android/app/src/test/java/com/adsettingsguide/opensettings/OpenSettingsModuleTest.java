@@ -1,4 +1,4 @@
-package com.miuiadshelper.opensettings;
+package com.adsettingsguide.opensettings;
 
 import android.app.Activity;
 import android.content.ActivityNotFoundException;

@@ -1,4 +1,4 @@
-package com.miuiadshelper.opensettings;
+package com.adsettingsguide.opensettings;
 
 import android.annotation.SuppressLint;
 import android.app.Activity;
